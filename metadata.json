@@ -1,0 +1,7 @@
+{
+  "name": "NaturaHeal - Home Remedies & Wellness",
+  "description": "A comprehensive guide to natural home remedies for common ailments, featuring an AI-powered wellness assistant and curated natural treatments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
